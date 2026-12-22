@@ -1,5 +1,5 @@
 <h1 align="center">Dr. Mohammad Reza Eidi</h1>
-<p align="center"><strong>Software Engineer · Founder of Yasora Labs · PhD in Physics</strong></p>
+<p align="center"><strong>Software Engineer · Independent Software Projects · PhD in Physics</strong></p>
 <p align="center">Agentic AI Engineering · Software Architecture · Enterprise Software · Scientific Computing</p>
 <p align="center">
   <a href="https://github.com/Yasora-Labs"><img alt="Yasora Labs" src="https://img.shields.io/badge/Yasora_Labs-174B63?style=for-the-badge&logo=github&logoColor=white"></a>
@@ -12,7 +12,7 @@
 
 I build software with a research mindset: clear specifications, modular architecture, reproducible tests and human-led technical decisions. My background combines quantum-physics research and scientific computing with more than four years of enterprise software development in the SAP ecosystem (ABAP / ABAP OO).
 
-Through **[Yasora Labs](https://github.com/Yasora-Labs)**, I design and coordinate AI-assisted product development, local-first applications and developer tooling.
+Under the name **[Yasora Labs](https://github.com/Yasora-Labs)**, I work on independent software projects, open-source tools, AI-assisted engineering and product prototypes.
 
 ## Selected projects
 
@@ -22,7 +22,7 @@ Through **[Yasora Labs](https://github.com/Yasora-Labs)**, I design and coordina
       <h3><a href="https://github.com/Yasora-Labs/YasNava-Support">YasNava</a></h3>
       <img alt="Media software" src="https://img.shields.io/badge/Media_software-735B35?style=for-the-badge"><br><br>
       Cross-platform media organization and playback, localization and profile security.<br><br>
-      <strong>Private commercial development</strong><br><br><a href="https://github.com/Yasora-Labs/YasNava-Support"><img alt="Public support" src="https://img.shields.io/badge/Public_support-735B35?style=for-the-badge"></a>
+      <strong>Private development · Pre-release</strong><br><br><a href="https://github.com/Yasora-Labs/YasNava-Support"><img alt="Project information" src="https://img.shields.io/badge/Project_information-735B35?style=for-the-badge"></a>
     </td>
     <td width="50%" valign="top">
       <h3>YasCareer</h3>
@@ -161,9 +161,9 @@ Web frameworks, APIs and cross-platform development environments are also part o
 - [FFT-HHG-Fortran](https://github.com/mreidi/FFT-HHG-Fortran) — Research foundation: Fortran-based FFT/HHG workflows.
 - [Traffic-Jam](https://github.com/mreidi/Traffic-Jam) — Earlier software project.
 
-## Let's collaborate
+## Connect & Exchange
 
-I welcome conversations about custom software products, agentic AI, multi-agent orchestration, software architecture, enterprise integrations, intelligent automation and research software, as well as relevant professional opportunities.
+I welcome technical discussions about software architecture, agentic AI, open-source development, intelligent automation and scientific computing, as well as relevant professional opportunities.
 
 <p align="center">
   <a href="https://de.linkedin.com/in/mreidi/de"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/Connect_on_LinkedIn-0969A2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
