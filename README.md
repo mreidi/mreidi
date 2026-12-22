@@ -3,8 +3,8 @@
 <p align="center">Agentic AI Engineering · Software Architecture · Enterprise Software · Scientific Computing</p>
 <p align="center">
   <a href="https://github.com/Yasora-Labs"><img alt="Yasora Labs" src="https://img.shields.io/badge/Yasora_Labs-174B63?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="#selected-projects"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-315F8C?style=for-the-badge"></a>
-  <a href="#engineering-approach"><img alt="Engineering" src="https://img.shields.io/badge/Engineering-26746E?style=for-the-badge"></a>
+  <a href="https://github.com/mreidi#user-content-selected-projects"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-315F8C?style=for-the-badge"></a>
+  <a href="https://github.com/mreidi#user-content-engineering-approach"><img alt="Engineering" src="https://img.shields.io/badge/Engineering-26746E?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/mreidi"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0969A2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 </p>
 
