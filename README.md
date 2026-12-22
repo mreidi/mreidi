@@ -19,16 +19,16 @@ Through **[Yasora Labs](https://github.com/Yasora-Labs)**, I design and coordina
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Yasora-Labs/YasGuard">YasGuard</a></h3>
-      <img alt="Agent governance" src="https://img.shields.io/badge/Agent_governance-315F8C?style=for-the-badge"><br><br>
-      Local-first task ownership, scope control, Git auditing and review records for cooperating coding agents.<br><br>
-      <strong>Open source · MIT · Runnable baseline</strong><br><br><a href="https://github.com/Yasora-Labs/YasGuard"><img alt="View repository" src="https://img.shields.io/badge/View_repository-315F8C?style=for-the-badge"></a>
+      <h3><a href="https://github.com/Yasora-Labs/YasNava-Support">YasNava</a></h3>
+      <img alt="Media software" src="https://img.shields.io/badge/Media_software-735B35?style=for-the-badge"><br><br>
+      Cross-platform media organization and playback, localization and profile security.<br><br>
+      <strong>Private commercial development</strong><br><br><a href="https://github.com/Yasora-Labs/YasNava-Support"><img alt="Public support" src="https://img.shields.io/badge/Public_support-735B35?style=for-the-badge"></a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Yasora-Labs/YasForma">YasForma</a></h3>
-      <img alt="Document intelligence" src="https://img.shields.io/badge/Document_intelligence-26746E?style=for-the-badge"><br><br>
-      Local document conversion, batch workflows and Markdown editing. Desktop integration with MarkItDown.<br><br>
-      <strong>Open source · MIT application code · Alpha</strong><br><br><a href="https://github.com/Yasora-Labs/YasForma"><img alt="View repository" src="https://img.shields.io/badge/View_repository-26746E?style=for-the-badge"></a>
+      <h3>YasCareer</h3>
+      <img alt="Workflow automation" src="https://img.shields.io/badge/Workflow_automation-475569?style=for-the-badge"><br><br>
+      Privacy-conscious job discovery, explainable matching and application workflow management.<br><br>
+      <strong>Private MVP · Not publicly released</strong>
     </td>
   </tr>
   <tr>
@@ -39,24 +39,24 @@ Through **[Yasora Labs](https://github.com/Yasora-Labs)**, I design and coordina
       <strong>Open source · AGPL-3.0</strong><br><br><a href="https://github.com/Yasora-Labs/YasMemora"><img alt="View repository" src="https://img.shields.io/badge/View_repository-725381?style=for-the-badge"></a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Yasora-Labs/YasNava-Support">YasNava</a></h3>
-      <img alt="Media software" src="https://img.shields.io/badge/Media_software-735B35?style=for-the-badge"><br><br>
-      Cross-platform media organization and playback, localization and profile security.<br><br>
-      <strong>Private commercial development</strong><br><br><a href="https://github.com/Yasora-Labs/YasNava-Support"><img alt="Public support" src="https://img.shields.io/badge/Public_support-735B35?style=for-the-badge"></a>
+      <h3><a href="https://github.com/Yasora-Labs/YasForma">YasForma</a></h3>
+      <img alt="Document intelligence" src="https://img.shields.io/badge/Document_intelligence-26746E?style=for-the-badge"><br><br>
+      Local document conversion, batch workflows and Markdown editing. Desktop integration with MarkItDown.<br><br>
+      <strong>Open source · MIT application code · Alpha</strong><br><br><a href="https://github.com/Yasora-Labs/YasForma"><img alt="View repository" src="https://img.shields.io/badge/View_repository-26746E?style=for-the-badge"></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/mreidi/FFT-HHG-Python">Scientific Computing</a></h3>
-      <img alt="Computational physics" src="https://img.shields.io/badge/Computational_physics-315F8C?style=for-the-badge"><br><br>
-      FFT analysis of high-harmonic generation, numerical modeling and reproducible research in Python and Fortran.<br><br>
-      <strong>Public research code</strong><br><br><a href="https://github.com/mreidi/FFT-HHG-Python"><img alt="Python repository" src="https://img.shields.io/badge/Python_repository-315F8C?style=for-the-badge"></a>
+      <h3><a href="https://github.com/Yasora-Labs/YasGuard">YasGuard</a></h3>
+      <img alt="Agent governance" src="https://img.shields.io/badge/Agent_governance-315F8C?style=for-the-badge"><br><br>
+      Local-first task ownership, scope control, Git auditing and review records for cooperating coding agents.<br><br>
+      <strong>Open source · MIT · Runnable baseline</strong><br><br><a href="https://github.com/Yasora-Labs/YasGuard"><img alt="View repository" src="https://img.shields.io/badge/View_repository-315F8C?style=for-the-badge"></a>
     </td>
     <td width="50%" valign="top">
-      <h3>YasCareer</h3>
-      <img alt="Workflow automation" src="https://img.shields.io/badge/Workflow_automation-475569?style=for-the-badge"><br><br>
-      Privacy-conscious job discovery, explainable matching and application workflow management.<br><br>
-      <strong>Private MVP · Not publicly released</strong>
+      <h3><a href="https://github.com/mreidi/FFT-HHG-Python">Academic &amp; Research Foundations</a></h3>
+      <img alt="Computational physics" src="https://img.shields.io/badge/Computational_physics-315F8C?style=for-the-badge"><br><br>
+      FFT analysis of high-harmonic generation, numerical modeling and reproducible research in Python and Fortran (FFT-HHG-Python and FFT-HHG-Fortran).<br><br>
+      <strong>Research foundations · Public research code</strong><br><br><a href="https://github.com/mreidi/FFT-HHG-Python"><img alt="Python repository" src="https://img.shields.io/badge/Python_repository-315F8C?style=for-the-badge"></a> <a href="https://github.com/mreidi/FFT-HHG-Fortran"><img alt="Fortran repository" src="https://img.shields.io/badge/Fortran_repository-725381?style=for-the-badge"></a>
     </td>
   </tr>
 </table>
@@ -64,10 +64,10 @@ Through **[Yasora Labs](https://github.com/Yasora-Labs)**, I design and coordina
 <details>
 <summary><strong>Project maturity, upstream attribution and limitations</strong></summary>
 
-- **YasGuard:** advisory coordination safeguards, not an OS sandbox, process isolator or security boundary. See the [public repository](https://github.com/Yasora-Labs/YasGuard) for its runnable baseline and reconciliation plan.
-- **YasForma:** integrates Microsoft's [MarkItDown](https://github.com/microsoft/markitdown) on desktop; Android uses a distinct limited offline converter. Local macOS arm64 and Android debug builds are verified; other native builds, signing, notarization and physical-device QA remain pending.
-- **YasMemora:** an independent fork of [Etude](https://github.com/Zibhelina/etude), retaining AGPL-3.0 and upstream attribution. Desktop encrypted folder sync is supported; live Android sync is not implemented.
 - **YasNava and YasCareer:** private development projects. No private source, internal architecture or unverified production claims are included here.
+- **YasMemora:** an independent fork of [Etude](https://github.com/Zibhelina/etude), retaining AGPL-3.0 and upstream attribution. Desktop encrypted folder sync is supported; live Android sync is not implemented.
+- **YasForma:** integrates Microsoft's [MarkItDown](https://github.com/microsoft/markitdown) on desktop; Android uses a distinct limited offline converter. Local macOS arm64 and Android debug builds are verified; other native builds, signing, notarization and physical-device QA remain pending.
+- **YasGuard:** advisory coordination safeguards, not an OS sandbox, process isolator or security boundary. See the [public repository](https://github.com/Yasora-Labs/YasGuard) for its runnable baseline and reconciliation plan.
 
 </details>
 
@@ -156,8 +156,8 @@ Web frameworks, APIs and cross-platform development environments are also part o
 
 ## Research & public code
 
-- [FFT-HHG-Python](https://github.com/mreidi/FFT-HHG-Python) — Python tools for FFT analysis of high-harmonic generation.
-- [FFT-HHG-Fortran](https://github.com/mreidi/FFT-HHG-Fortran) — Fortran-based FFT/HHG workflows.
+- [FFT-HHG-Python](https://github.com/mreidi/FFT-HHG-Python) — Research foundation: Python tools for FFT analysis of high-harmonic generation.
+- [FFT-HHG-Fortran](https://github.com/mreidi/FFT-HHG-Fortran) — Research foundation: Fortran-based FFT/HHG workflows.
 - [Traffic-Jam](https://github.com/mreidi/Traffic-Jam) — Earlier software project.
 
 ## Let's collaborate
