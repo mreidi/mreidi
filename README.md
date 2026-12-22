@@ -1,68 +1,85 @@
 <h1 align="center">Dr. Mohammad Reza Eidi</h1>
-<p align="center"><strong>AI-assisted Software Engineering · Scientific Computing · Product Development</strong></p>
-<p align="center">Research-driven engineering. Local-first applications. Responsible AI-assisted development.</p>
-<p align="center"><a href="https://github.com/Yasora-Labs">Yasora Labs</a> · <a href="https://github.com/Yasora-Labs/YasMemora">YasMemora</a> · <a href="https://github.com/Yasora-Labs/YasForma">YasForma</a> · <a href="https://github.com/Yasora-Labs/YasGuard">YasGuard</a></p>
+
+<p align="center"><strong>Agentic Software Engineering | Multi-Agent Orchestration | AI Systems | Software Architecture | PhD in Physics</strong></p>
+<p align="center">Building reliable AI-assisted engineering workflows and practical software products.</p>
+<p align="center">
+  <a href="https://github.com/Yasora-Labs">Yasora Labs</a> ·
+  <a href="https://github.com/Yasora-Labs/YasGuard">YasGuard</a> ·
+  <a href="https://github.com/Yasora-Labs/YasMemora">YasMemora</a> ·
+  <a href="https://github.com/Yasora-Labs/YasForma">YasForma</a>
+</p>
 
 ## About
 
-I am a physicist with a PhD in quantum physics and a research-driven approach to software development. Through Yasora Labs, I work on local-first, multilingual, privacy-conscious applications across desktop, web and mobile.
+I am a software engineering professional with a PhD in Physics (quantum physics) and a background in scientific computing, numerical modeling, high-performance computing, and enterprise software development.
 
-My focus is turning AI-assisted development into a disciplined engineering workflow: clearly defined requirements, human-led product decisions, coordinated agents, independent review, reproducible testing and maintainable software.
+As the founder of **[Yasora Labs](https://github.com/Yasora-Labs)**, an independent software initiative, I design and coordinate cross-platform software products and developer tools using structured AI-assisted engineering methods.
 
-## Yasora Labs — selected products
+My work goes beyond generating code with prompts. I define requirements and architecture, break work into verifiable tasks, coordinate specialized AI agents, establish execution boundaries, review changes, and use testing and evidence to decide what is ready.
 
-| Product | Mission | Project status |
+## Engineering focus
+
+| Area | How I approach it |
+| --- | --- |
+| **Agentic software engineering** | Specification-driven implementation, task decomposition, human-led product decisions, and testable acceptance criteria. |
+| **Multi-agent orchestration** | Coordinator/worker workflows, explicit task ownership, dependency management, isolated workspaces, and structured handovers. |
+| **Agent harness engineering** | Repository instructions, scoped tool permissions, task isolation, execution boundaries, and human approval gates. |
+| **Context engineering** | Durable project knowledge, structured handovers, execution checkpoints, and recovery paths. |
+| **AI systems & automation** | Model/tool integration, MCP-enabled workflows, developer automation, and controlled AI-assisted software delivery. |
+| **Software architecture** | Component boundaries, cross-platform applications, integrations, local-first design, maintainability, and security considerations. |
+| **Verification & governance** | Scope-controlled changes, independent review, reproducible tests, regression checks, and human approval gates. |
+
+## Selected Yasora Labs projects
+
+| Project | Focus | Project status |
 | --- | --- | --- |
-| [**YasMemora**](https://github.com/Yasora-Labs/YasMemora) | Offline-first language learning and spaced repetition; based on the open-source Etude project. | Open source · AGPL-3.0 |
-| [**YasForma**](https://github.com/Yasora-Labs/YasForma) | Local document conversion, Markdown editing and document workflows. | Open source · Alpha |
-| [**YasGuard**](https://github.com/Yasora-Labs/YasGuard) | Local-first agent coordination, scoped task ownership and Git change audits. | Open source · Runnable baseline |
-| **YasNava** | Cross-platform multimedia and playback experience. | Commercial · [Public support](https://github.com/Yasora-Labs/YasNava-Support) |
-| **YasCareer** | Intelligent job discovery, matching and application workflow management. | Development authorized; private MVP in progress |
+| **[YasGuard](https://github.com/Yasora-Labs/YasGuard)** | Local-first coordination ledger for coding agents; task claims, overlapping-scope prevention, Git working-tree audit, and review history. | Open source · Runnable baseline; advisory safeguards, not an OS sandbox. |
+| **[YasMemora](https://github.com/Yasora-Labs/YasMemora)** | Offline-first spaced-repetition and language-learning software, based on the Etude open-source project. | Open source · AGPL-3.0; desktop encrypted folder sync, no live Android sync. |
+| **[YasForma](https://github.com/Yasora-Labs/YasForma)** | Local document conversion, Markdown preview/editing, and cross-platform desktop workflows. | Open source · MIT · Alpha; native builds, signing, and device QA have outstanding checks. |
+| **YasNava** | Cross-platform media application with a focus on playback, source handling, localization, and profile security. | Independent commercial development · [Public support repository](https://github.com/Yasora-Labs/YasNava-Support). |
+| **YasCareer** | Privacy-conscious job discovery, matching, and application workflow management. | Private MVP development; not presented as a finished public product. |
 
-YasForma and YasGuard were formerly hosted at `Yasora-Markdown-Studio` and `yasora-agentguard` (GitHub redirects preserved). Project-specific licenses and upstream contributions are documented in the respective repositories.
+Public project capabilities, upstream attribution, licenses, and limitations are documented in the corresponding repositories. YasForma and YasGuard were previously associated with the Yasora-Markdown-Studio and yasora-agentguard names. Planned features are not represented as implemented.
 
-## Research & scientific computing
+## Engineering workflow
 
-- [FFT-HHG-Python](https://github.com/mreidi/FFT-HHG-Python) — Python scripts for FFT analysis of high-harmonic generation.
-- [FFT-HHG-Fortran](https://github.com/mreidi/FFT-HHG-Fortran) — Fortran implementation of FFT-related HHG workflows.
-- [Traffic-Jam](https://github.com/mreidi/Traffic-Jam) — Earlier public software project.
+**Specify → Architect → Delegate → Implement → Review → Test → Accept → Document**
 
-## Skills and engineering practice
+1. Define product requirements, constraints, architecture, and acceptance criteria.
+2. Decompose work into scoped tasks and assign appropriate AI tools or agents.
+3. Isolate changes where needed; preserve Git history and working baselines.
+4. Review implementations, run unit/integration/regression checks, and investigate failures.
+5. Apply human approval to sensitive decisions and maintain a reproducible handover.
 
-| Discipline | Focus |
+**AI agents accelerate implementation; engineering accountability and acceptance remain human-led.**
+
+## Programming background and tooling
+
+**Languages I have worked with directly:** Python, modern Fortran, Bash/shell scripting, and ABAP. My scientific background includes numerical simulations, scientific software, and HPC workflows.
+
+**Technologies across AI-assisted projects:** JavaScript, TypeScript, Node.js, Java/Android environments, web and cross-platform frameworks, SQLite, PWAs, and APIs. Their presence in a project is **not** a claim of equivalent personal programming mastery in every language or framework.
+
+### AI development and engineering tools
+
+| Purpose | Tools and workflows |
 | --- | --- |
-| Scientific computing | Quantum physics, numerical methods, signal processing, Python and Fortran |
-| Product engineering | Requirements, architecture, cross-platform UI, responsive and multilingual applications |
-| Agentic engineering | Multi-agent orchestration, task scoping, model selection, independent review and handover |
-| Software quality | Automated tests, emulator testing, acceptance criteria, release validation |
-| Data and automation | SQLite, workflow automation, data processing, local-first systems |
-| Delivery | Git, worktrees, CI/CD, versioned artifacts, documentation and reproducible backups |
+| AI-assisted development & coordination | Orca, Claude Code, OpenAI Codex, ChatGPT, Google Antigravity, Gemini, GitHub Copilot, Factory Droid |
+| Agent harness, context & specifications | MCP (Model Context Protocol), OpenSpec, Serena, Context7, RTK |
+| Version control & delivery | Git, GitHub, Git worktrees, GitHub Issues, GitHub Actions, Docker |
+| Verification & device QA | Playwright, Maestro, Android SDK, ADB, Android emulators |
+| Workflow integration | n8n, local CLI tools, automation scripts, SQLite, macOS and Linux |
 
-## Development tools
+These reflect direct use, integration, or coordination across projects—not a claim of expert-level mastery of every tool. Local LLM environments, including Ollama, are an area of exploration.
 
-Tools used across my engineering and research workflows; project-level attribution is documented separately.
+## Scientific computing
 
-| Purpose | Toolkit |
-| --- | --- |
-| AI-assisted development | Claude Code, OpenAI Codex, ChatGPT, Google Antigravity, Gemini, Qwen, Factory Droid |
-| Agent orchestration | Orca, scoped workers, Git worktrees, MCP integrations |
-| Context & specification | Context7, Serena, RTK, OpenSpec, Obsidian |
-| Design & simplification | Unslop, Ponytail, shared design systems |
-| Programming & platforms | Python, Fortran, TypeScript, JavaScript, Node.js, Java, HTML/CSS |
-| Testing & device QA | Playwright, Maestro, Android Debug Bridge, Android emulators |
-| Automation & delivery | Git, GitHub Actions, n8n, Docker, Google Drive backups |
+My research background informs how I approach complex systems: analytical modeling, reproducibility, numerical methods, and evidence-based problem-solving.
 
-## How I use AI
-
-1. **Define:** requirements, risks, acceptance criteria, architecture and product design.
-2. **Coordinate:** select relevant agents, isolate work, define ownership and prevent duplicate changes.
-3. **Implement:** incremental development, semantic code navigation and verified documentation.
-4. **Validate:** independent code review, automated testing, real builds and device checks.
-5. **Maintain:** versioned releases, truthful documentation, licensing, security and recoverable backups.
-
-AI-assisted engineering supports human judgment; it does not replace it. I prioritize technical clarity, verifiable results, user privacy and maintainability.
+- [FFT-HHG-Python](https://github.com/mreidi/FFT-HHG-Python) — Python tools for FFT analysis of high-harmonic generation.
+- [FFT-HHG-Fortran](https://github.com/mreidi/FFT-HHG-Fortran) — Fortran-based FFT/HHG workflows.
+- [Traffic-Jam](https://github.com/mreidi/Traffic-Jam) — Earlier software project.
 
 ---
 
-<p align="center"><strong>Research mindset. Practical engineering. Responsible AI.</strong></p>
-<p align="center"><a href="https://github.com/Yasora-Labs">Explore Yasora Labs</a></p>
+<p align="center"><strong>Research mindset. Structured agentic engineering. Verifiable software.</strong></p>
+<p align="center"><a href="https://github.com/Yasora-Labs">Explore Yasora Labs →</a></p>
