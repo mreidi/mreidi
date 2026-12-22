@@ -1,7 +1,7 @@
 <h1 align="center">Dr. Mohammad Reza Eidi</h1>
 <p align="center"><strong>AI-assisted Software Engineering · Scientific Computing · Product Development</strong></p>
 <p align="center">Research-driven engineering. Local-first applications. Responsible AI-assisted development.</p>
-<p align="center"><a href="https://github.com/Yasora-Labs">Yasora Labs</a> · <a href="https://github.com/Yasora-Labs/YasMemora">YasMemora</a> · <a href="https://github.com/Yasora-Labs/Yasora-Markdown-Studio">YasForma</a> · <a href="https://github.com/Yasora-Labs/yasora-agentguard">YasGuard</a></p>
+<p align="center"><a href="https://github.com/Yasora-Labs">Yasora Labs</a> · <a href="https://github.com/Yasora-Labs/YasMemora">YasMemora</a> · <a href="https://github.com/Yasora-Labs/YasForma">YasForma</a> · <a href="https://github.com/Yasora-Labs/YasGuard">YasGuard</a></p>
 
 ## About
 
@@ -14,12 +14,12 @@ My focus is turning AI-assisted development into a disciplined engineering workf
 | Product | Mission | Project status |
 | --- | --- | --- |
 | [**YasMemora**](https://github.com/Yasora-Labs/YasMemora) | Offline-first language learning and spaced repetition; based on the open-source Etude project. | Open source · AGPL-3.0 |
-| [**YasForma**](https://github.com/Yasora-Labs/Yasora-Markdown-Studio) | Local document conversion, Markdown editing and document workflows. | Open source · Alpha |
-| [**YasGuard**](https://github.com/Yasora-Labs/yasora-agentguard) | Local-first agent coordination, scoped task ownership and Git change audits. | Open source · Runnable baseline |
+| [**YasForma**](https://github.com/Yasora-Labs/YasForma) | Local document conversion, Markdown editing and document workflows. | Open source · Alpha |
+| [**YasGuard**](https://github.com/Yasora-Labs/YasGuard) | Local-first agent coordination, scoped task ownership and Git change audits. | Open source · Runnable baseline |
 | **YasNava** | Cross-platform multimedia and playback experience. | Commercial · [Public support](https://github.com/Yasora-Labs/YasNava-Support) |
-| **YasCareer** | Intelligent job discovery, matching and application workflow management. | Development authorized; planning baseline |
+| **YasCareer** | Intelligent job discovery, matching and application workflow management. | Development authorized; private MVP in progress |
 
-YasForma and YasGuard are product names for existing repositories; repository paths may retain their original names during migration. Project-specific licenses and upstream contributions are documented in the respective repositories.
+YasForma and YasGuard were formerly hosted at `Yasora-Markdown-Studio` and `yasora-agentguard` (GitHub redirects preserved). Project-specific licenses and upstream contributions are documented in the respective repositories.
 
 ## Research & scientific computing
 
