@@ -5,7 +5,7 @@
   <a href="https://github.com/Yasora-Labs"><img alt="Yasora Labs" src="https://img.shields.io/badge/Yasora_Labs-174B63?style=for-the-badge&logo=github&logoColor=white"></a>
   <a href="https://github.com/mreidi#user-content-selected-projects"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-315F8C?style=for-the-badge"></a>
   <a href="https://github.com/mreidi#user-content-engineering-approach"><img alt="Engineering" src="https://img.shields.io/badge/Engineering-26746E?style=for-the-badge"></a>
-  <a href="https://www.linkedin.com/in/mreidi"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0969A2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://de.linkedin.com/in/mreidi/de"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0969A2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 </p>
 
 ---
@@ -98,23 +98,24 @@ Through **[Yasora Labs](https://github.com/Yasora-Labs)**, I design and coordina
 
 ## Engineering approach
 
-```mermaid
-flowchart TD
-    A["Requirements & architecture"] --> B["Scoped tasks & agent orchestration"]
-    B --> C["Implementation"]
-    C --> D["Independent review & tests"]
-    D --> E{"Acceptance criteria met?"}
-    E -->|No| C
-    E -->|Yes| F["Human acceptance & documented delivery"]
-    classDef design fill:#315F8C,color:#fff,stroke:#315F8C
-    classDef build fill:#475569,color:#fff,stroke:#475569
-    classDef verify fill:#725381,color:#fff,stroke:#725381
-    classDef delivery fill:#26746E,color:#fff,stroke:#26746E
-    class A,B design
-    class C build
-    class D,E verify
-    class F delivery
-```
+<table>
+  <tr>
+    <td valign="top" width="22%"><img alt="Plan" src="https://img.shields.io/badge/01_PLAN-315F8C?style=flat-square"></td>
+    <td valign="top"><strong>Define &amp; architect</strong><br>Requirements, architecture, constraints and acceptance criteria.</td>
+  </tr>
+  <tr>
+    <td valign="top"><img alt="Build" src="https://img.shields.io/badge/02_BUILD-475569?style=flat-square"></td>
+    <td valign="top"><strong>Orchestrate &amp; implement</strong><br>Scoped tasks, clear agent ownership and controlled changes.</td>
+  </tr>
+  <tr>
+    <td valign="top"><img alt="Verify" src="https://img.shields.io/badge/03_VERIFY-725381?style=flat-square"></td>
+    <td valign="top"><strong>Review &amp; test</strong><br>Independent review, reproducible tests and regression checks. Resolve failures before acceptance.</td>
+  </tr>
+  <tr>
+    <td valign="top"><img alt="Deliver" src="https://img.shields.io/badge/04_DELIVER-26746E?style=flat-square"></td>
+    <td valign="top"><strong>Accept &amp; deliver</strong><br>Human approval, documented results and reproducible handovers.</td>
+  </tr>
+</table>
 
 **AI accelerates implementation; engineering accountability and acceptance remain human-led.**
 
@@ -165,7 +166,7 @@ Web frameworks, APIs and cross-platform development environments are also part o
 I welcome conversations about custom software products, agentic AI, multi-agent orchestration, software architecture, enterprise integrations, intelligent automation and research software, as well as relevant professional opportunities.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mreidi"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/Connect_on_LinkedIn-0969A2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://de.linkedin.com/in/mreidi/de"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/Connect_on_LinkedIn-0969A2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://github.com/Yasora-Labs"><img alt="Explore Yasora Labs" src="https://img.shields.io/badge/Explore_Yasora_Labs-174B63?style=for-the-badge&logo=github&logoColor=white"></a>
   <a href="https://github.com/mreidi?tab=repositories"><img alt="Explore repositories" src="https://img.shields.io/badge/Explore_repositories-475569?style=for-the-badge"></a>
 </p>
