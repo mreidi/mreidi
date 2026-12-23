@@ -21,14 +21,14 @@ Under the name **[Yasora Labs](https://github.com/Yasora-Labs)**, I work on inde
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Yasora-Labs/YasNava-Support">YasNava</a></h3>
       <img alt="Media software" src="https://img.shields.io/badge/Media_software-735B35?style=for-the-badge"><br><br>
-      Cross-platform media organization and playback, localization and profile security.<br><br>
+      Media player for your own sources, for phone, TV and the web.<br><br>
       <strong>Private development · Pre-release</strong><br><br><a href="https://github.com/Yasora-Labs/YasNava-Support"><img alt="Project information" src="https://img.shields.io/badge/Project_information-735B35?style=for-the-badge"></a>
     </td>
     <td width="50%" valign="top">
-      <h3>YasCareer</h3>
+      <h3><a href="https://github.com/Yasora-Labs/YasCareer">YasCareer</a></h3>
       <img alt="Workflow automation" src="https://img.shields.io/badge/Workflow_automation-475569?style=for-the-badge"><br><br>
       Privacy-conscious job discovery, explainable matching and application workflow management.<br><br>
-      <strong>Private MVP · Not publicly released</strong>
+      <strong>Open source · MIT · Alpha (0.1.0)</strong><br><br><a href="https://github.com/Yasora-Labs/YasCareer"><img alt="View repository" src="https://img.shields.io/badge/View_repository-475569?style=for-the-badge"></a>
     </td>
   </tr>
   <tr>
@@ -50,7 +50,7 @@ Under the name **[Yasora Labs](https://github.com/Yasora-Labs)**, I work on inde
       <h3><a href="https://github.com/Yasora-Labs/YasGuard">YasGuard</a></h3>
       <img alt="Agent governance" src="https://img.shields.io/badge/Agent_governance-315F8C?style=for-the-badge"><br><br>
       Local-first task ownership, scope control, Git auditing and review records for cooperating coding agents.<br><br>
-      <strong>Open source · MIT · Runnable baseline</strong><br><br><a href="https://github.com/Yasora-Labs/YasGuard"><img alt="View repository" src="https://img.shields.io/badge/View_repository-315F8C?style=for-the-badge"></a>
+      <strong>Open source · MIT · Alpha, no release yet</strong><br><br><a href="https://github.com/Yasora-Labs/YasGuard"><img alt="View repository" src="https://img.shields.io/badge/View_repository-315F8C?style=for-the-badge"></a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/mreidi/FFT-HHG-Python">Academic &amp; Research Foundations</a></h3>
@@ -64,7 +64,8 @@ Under the name **[Yasora Labs](https://github.com/Yasora-Labs)**, I work on inde
 <details>
 <summary><strong>Project maturity, upstream attribution and limitations</strong></summary>
 
-- **YasNava and YasCareer:** private development projects. No private source, internal architecture or unverified production claims are included here.
+- **YasNava:** private development, pre-release; nothing is published yet. No private source, internal architecture or unverified production claims are included here.
+- **YasCareer:** open source, alpha. macOS is the only platform with a release (0.1.0, a Python package run in the browser).
 - **YasMemora:** an independent fork of [Etude](https://github.com/Zibhelina/etude), retaining AGPL-3.0 and upstream attribution. Desktop encrypted folder sync is supported; live Android sync is not implemented.
 - **YasForma:** integrates Microsoft's [MarkItDown](https://github.com/microsoft/markitdown) on desktop; Android uses a distinct limited offline converter. Local macOS arm64 and Android debug builds are verified; other native builds, signing, notarization and physical-device QA remain pending.
 - **YasGuard:** advisory coordination safeguards, not an OS sandbox, process isolator or security boundary. See the [public repository](https://github.com/Yasora-Labs/YasGuard) for its runnable baseline and reconciliation plan.
