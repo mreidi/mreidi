@@ -1,3 +1,5 @@
+<p align="center"><a href="https://github.com/Yasora-Labs"><img src="https://raw.githubusercontent.com/Yasora-Labs/.github/main/assets/logos/yasora-labs.svg" width="96" alt="Yasora Labs logo"></a></p>
+
 <h1 align="center">Dr. Mohammad Reza Eidi</h1>
 <p align="center"><strong>Software Engineer · Independent Software Projects · PhD in Physics</strong></p>
 <p align="center">Agentic AI Engineering · Software Architecture · Enterprise Software · Scientific Computing</p>
@@ -19,13 +21,13 @@ Under the name **[Yasora Labs](https://github.com/Yasora-Labs)**, I work on inde
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Yasora-Labs/YasNava-Support">YasNava</a></h3>
+      <h3><img src="https://raw.githubusercontent.com/Yasora-Labs/.github/main/assets/logos/yasnava.svg" width="56" align="absmiddle" alt="YasNava logo">&nbsp; <a href="https://github.com/Yasora-Labs/YasNava-Support">YasNava</a></h3>
       <img alt="Media software" src="https://img.shields.io/badge/Media_software-735B35?style=for-the-badge"><br><br>
       Media player for your own sources, for phone, TV and the web.<br><br>
       <strong>Private development · Pre-release</strong><br><br><a href="https://github.com/Yasora-Labs/YasNava-Support"><img alt="Project information" src="https://img.shields.io/badge/Project_information-735B35?style=for-the-badge"></a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Yasora-Labs/YasCareer">YasCareer</a></h3>
+      <h3><img src="https://raw.githubusercontent.com/Yasora-Labs/.github/main/assets/logos/yascareer.svg" width="56" align="absmiddle" alt="YasCareer logo">&nbsp; <a href="https://github.com/Yasora-Labs/YasCareer">YasCareer</a></h3>
       <img alt="Workflow automation" src="https://img.shields.io/badge/Workflow_automation-475569?style=for-the-badge"><br><br>
       Privacy-conscious job discovery, explainable matching and application workflow management.<br><br>
       <strong>Open source · MIT · Alpha (0.1.0)</strong><br><br><a href="https://github.com/Yasora-Labs/YasCareer"><img alt="View repository" src="https://img.shields.io/badge/View_repository-475569?style=for-the-badge"></a>
@@ -33,13 +35,13 @@ Under the name **[Yasora Labs](https://github.com/Yasora-Labs)**, I work on inde
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Yasora-Labs/YasMemora">YasMemora</a></h3>
+      <h3><img src="https://raw.githubusercontent.com/Yasora-Labs/.github/main/assets/logos/yasmemora.svg" width="56" align="absmiddle" alt="YasMemora logo">&nbsp; <a href="https://github.com/Yasora-Labs/YasMemora">YasMemora</a></h3>
       <img alt="Learning systems" src="https://img.shields.io/badge/Learning_systems-725381?style=for-the-badge"><br><br>
       Offline-first flashcards, spaced repetition and multilingual study workflows, built on Etude.<br><br>
       <strong>Open source · AGPL-3.0</strong><br><br><a href="https://github.com/Yasora-Labs/YasMemora"><img alt="View repository" src="https://img.shields.io/badge/View_repository-725381?style=for-the-badge"></a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Yasora-Labs/YasForma">YasForma</a></h3>
+      <h3><img src="https://raw.githubusercontent.com/Yasora-Labs/.github/main/assets/logos/yasforma.svg" width="56" align="absmiddle" alt="YasForma logo">&nbsp; <a href="https://github.com/Yasora-Labs/YasForma">YasForma</a></h3>
       <img alt="Document intelligence" src="https://img.shields.io/badge/Document_intelligence-26746E?style=for-the-badge"><br><br>
       Local document conversion, batch workflows and Markdown editing. Desktop integration with MarkItDown.<br><br>
       <strong>Open source · MIT application code · Alpha</strong><br><br><a href="https://github.com/Yasora-Labs/YasForma"><img alt="View repository" src="https://img.shields.io/badge/View_repository-26746E?style=for-the-badge"></a>
@@ -47,7 +49,7 @@ Under the name **[Yasora Labs](https://github.com/Yasora-Labs)**, I work on inde
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Yasora-Labs/YasGuard">YasGuard</a></h3>
+      <h3><img src="https://raw.githubusercontent.com/Yasora-Labs/.github/main/assets/logos/yasguard.svg" width="56" align="absmiddle" alt="YasGuard logo">&nbsp; <a href="https://github.com/Yasora-Labs/YasGuard">YasGuard</a></h3>
       <img alt="Agent governance" src="https://img.shields.io/badge/Agent_governance-315F8C?style=for-the-badge"><br><br>
       Local-first task ownership, scope control, Git auditing and review records for cooperating coding agents.<br><br>
       <strong>Open source · MIT · Alpha, no release yet</strong><br><br><a href="https://github.com/Yasora-Labs/YasGuard"><img alt="View repository" src="https://img.shields.io/badge/View_repository-315F8C?style=for-the-badge"></a>
